@@ -22,3 +22,7 @@ desktop.ini
 *.mp4
 *.mov
 *.avi
+
+# відео прогонів для записки (додаток Г)
+!kursova/video/*.mp4
+!praktyka/06-avtomat-staniv/video.mp4
