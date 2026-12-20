@@ -1,5 +1,22 @@
 # Відео випробувань у Gears
 
+## Особиста серія від 20.12.2026
+
+Здобувач запустив кожну позу окремо та записав екран. Вісім прогонів завершилися штатно, на позах 4 і 10 вичерпано ліміт часу. Результати наведено в таблиці 3.1, часові межі кліпів у таблиці Г.4 [записки](../zapyska.pdf).
+
+| Старт | Відео | QR-код |
+| ---: | --- | --- |
+| 1 | [pose-01.mp4](https://github.com/MUMITROLIK/rob-2026/blob/4cf074c441b6f9bcebc50824c0f0ead63d3987a1/kursova/video/personal-2026-12-20/pose-01.mp4) | [QR](personal-2026-12-20/qr/pose-01.png) |
+| 2 | [pose-02.mp4](https://github.com/MUMITROLIK/rob-2026/blob/4cf074c441b6f9bcebc50824c0f0ead63d3987a1/kursova/video/personal-2026-12-20/pose-02.mp4) | [QR](personal-2026-12-20/qr/pose-02.png) |
+| 3 | [pose-03.mp4](https://github.com/MUMITROLIK/rob-2026/blob/4cf074c441b6f9bcebc50824c0f0ead63d3987a1/kursova/video/personal-2026-12-20/pose-03.mp4) | [QR](personal-2026-12-20/qr/pose-03.png) |
+| 4 | [pose-04.mp4](https://github.com/MUMITROLIK/rob-2026/blob/4cf074c441b6f9bcebc50824c0f0ead63d3987a1/kursova/video/personal-2026-12-20/pose-04.mp4) | [QR](personal-2026-12-20/qr/pose-04.png) |
+| 5 | [pose-05.mp4](https://github.com/MUMITROLIK/rob-2026/blob/4cf074c441b6f9bcebc50824c0f0ead63d3987a1/kursova/video/personal-2026-12-20/pose-05.mp4) | [QR](personal-2026-12-20/qr/pose-05.png) |
+| 6 | [pose-06.mp4](https://github.com/MUMITROLIK/rob-2026/blob/4cf074c441b6f9bcebc50824c0f0ead63d3987a1/kursova/video/personal-2026-12-20/pose-06.mp4) | [QR](personal-2026-12-20/qr/pose-06.png) |
+| 7 | [pose-07.mp4](https://github.com/MUMITROLIK/rob-2026/blob/4cf074c441b6f9bcebc50824c0f0ead63d3987a1/kursova/video/personal-2026-12-20/pose-07.mp4) | [QR](personal-2026-12-20/qr/pose-07.png) |
+| 8 | [pose-08.mp4](https://github.com/MUMITROLIK/rob-2026/blob/4cf074c441b6f9bcebc50824c0f0ead63d3987a1/kursova/video/personal-2026-12-20/pose-08.mp4) | [QR](personal-2026-12-20/qr/pose-08.png) |
+| 9 | [pose-09.mp4](https://github.com/MUMITROLIK/rob-2026/blob/4cf074c441b6f9bcebc50824c0f0ead63d3987a1/kursova/video/personal-2026-12-20/pose-09.mp4) | [QR](personal-2026-12-20/qr/pose-09.png) |
+| 10 | [pose-10.mp4](https://github.com/MUMITROLIK/rob-2026/blob/4cf074c441b6f9bcebc50824c0f0ead63d3987a1/kursova/video/personal-2026-12-20/pose-10.mp4) | [QR](personal-2026-12-20/qr/pose-10.png) |
+
 ## Автоматизована відеосерія від 16.12.2026
 
 Десять прогонів з позицій `kursova/scena/starty.json` виконано з програмою `kursova/kod/misiya.py` версії 4.
