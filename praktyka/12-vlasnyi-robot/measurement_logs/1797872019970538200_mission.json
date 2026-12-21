@@ -1,0 +1,16 @@
+{
+  "stage": "mission",
+  "runId": "side_decision_2026-12-21T16:53:27.899Z",
+  "fixture": "right_obstacle",
+  "variant": "after",
+  "decision": -1,
+  "right_cm": 19.25659260456842,
+  "angle_deg": -66,
+  "control_last_seen": 1,
+  "source": "original Gears transition; controlled entry into obstacle bypass",
+  "duration_s": 2.160899999976158,
+  "console": "RIGHT_CM 19.25659260456842\npidhid -> obkhid\nдатчик INPUT_7: праворуч 19.3 см, обхід ліворуч\nDECISION -1\nROTATION -66",
+  "frames": 380,
+  "visibility_start": "visible",
+  "visibility_end": "visible"
+}

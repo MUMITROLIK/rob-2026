@@ -1,0 +1,16 @@
+{
+  "stage": "mission",
+  "runId": "side_decision_2026-12-21T16:53:27.899Z",
+  "fixture": "right_obstacle",
+  "variant": "before",
+  "decision": 1,
+  "right_cm": null,
+  "angle_deg": 66,
+  "control_last_seen": 1,
+  "source": "original Gears transition; controlled entry into obstacle bypass",
+  "duration_s": 2.162,
+  "console": "pidhid -> obkhid\nDECISION 1\nROTATION 66",
+  "frames": 380,
+  "visibility_start": "visible",
+  "visibility_end": "visible"
+}

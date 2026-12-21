@@ -1,0 +1,18 @@
+{
+  "stage": "turns",
+  "runId": "2026-12-21T16:14:51.270Z",
+  "base_width_cm": 21.2,
+  "angles_deg": [
+    55,
+    54,
+    54,
+    56,
+    55
+  ],
+  "mean_deg": 54.8,
+  "duration_s": 9.710899999976158,
+  "console": "ANGLE 1 55\nANGLE 2 54\nANGLE 3 54\nANGLE 4 56\nANGLE 5 55",
+  "frames": 1739,
+  "visibility_start": "visible",
+  "visibility_end": "visible"
+}
